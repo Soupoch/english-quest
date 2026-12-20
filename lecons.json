@@ -132,8 +132,7 @@
        "Tu es prêt ?"
       ]
      ]
-    },
-    "tag": "accord-s"
+    }
    },
    {
     "titre": "Avoir : I have, she has",
@@ -265,8 +264,7 @@
        "As-tu un frère ?"
       ]
      ]
-    },
-    "tag": "accord-s"
+    }
    },
    {
     "titre": "Le présent : I play, he plays",
@@ -398,8 +396,7 @@
        "Elle regarde des séries."
       ]
      ]
-    },
-    "tag": "accord-s"
+    }
    },
    {
     "titre": "Do / Does : questions et négations",
@@ -531,8 +528,7 @@
        "Je ne comprends pas."
       ]
      ]
-    },
-    "tag": "auxiliaire"
+    }
    },
    {
     "titre": "Jours, heures et nombres",
@@ -664,8 +660,7 @@
        "Rendez-vous à 18 h."
       ]
      ]
-    },
-    "tag": "preposition"
+    }
    }
   ],
   "niveau": "A1"
@@ -803,8 +798,7 @@
        "Il pleut."
       ]
      ]
-    },
-    "tag": "temps"
+    }
    },
    {
     "titre": "Il y a / Pouvoir : there is, can",
@@ -936,8 +930,7 @@
        "Peux-tu m'aider ?"
       ]
      ]
-    },
-    "tag": "modal"
+    }
    },
    {
     "titre": "À qui ? my, your, his, her",
@@ -1069,8 +1062,7 @@
        "C'est à moi !"
       ]
      ]
-    },
-    "tag": "pronom"
+    }
    },
    {
     "titre": "Où ? in, on, at, under",
@@ -1202,8 +1194,7 @@
        "Il habite en Angleterre."
       ]
      ]
-    },
-    "tag": "preposition"
+    }
    },
    {
     "titre": "L'anglais du gaming",
@@ -1335,8 +1326,7 @@
        "Partie terminée !"
       ]
      ]
-    },
-    "tag": "vocabulaire"
+    }
    }
   ],
   "niveau": "A1"
@@ -1474,8 +1464,7 @@
        "J'ai essayé trois fois."
       ]
      ]
-    },
-    "tag": "temps"
+    }
    },
    {
     "titre": "Le passé : went, saw, ate…",
@@ -1607,8 +1596,7 @@
        "On a eu de la chance."
       ]
      ]
-    },
-    "tag": "verbe-irregulier"
+    }
    },
    {
     "titre": "Le passé : did you…? I didn't…",
@@ -1740,8 +1728,7 @@
        "Tu étais où ?"
       ]
      ]
-    },
-    "tag": "auxiliaire"
+    }
    },
    {
     "titre": "Le futur : going to, will",
@@ -1873,8 +1860,7 @@
        "Je ne le dirai à personne."
       ]
      ]
-    },
-    "tag": "temps"
+    }
    },
    {
     "titre": "Comparer : bigger, the best",
@@ -2006,8 +1992,7 @@
        "aussi dur que"
       ]
      ]
-    },
-    "tag": "comparatif"
+    }
    }
   ],
   "niveau": "A2"
@@ -2145,8 +2130,7 @@
       ],
       "how many times = combien de fois. Question : have you + participe ?"
      ]
-    ],
-    "tag": "preterit-pp"
+    ]
    },
    {
     "titre": "Devoir : must, have to, should",
@@ -2278,8 +2262,7 @@
       ],
       "« Il faut que tu… » = You have to / You must…"
      ]
-    ],
-    "tag": "modal"
+    ]
    },
    {
     "titre": "Quantités : some, any, much, many",
@@ -2411,8 +2394,7 @@
       ],
       "no + nom = aucun. Jamais de double négation en anglais (don't … no)."
      ]
-    ],
-    "tag": "article"
+    ]
    },
    {
     "titre": "Si… : if, would like",
@@ -2544,8 +2526,7 @@
       ],
       "Would you like to + verbe ?"
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Relier ses idées : so, because, when",
@@ -2677,8 +2658,7 @@
       ],
       "Après when (futur) : pas de will. when I've finished = quand j'aurai fini."
      ]
-    ],
-    "tag": "vocabulaire"
+    ]
    }
   ],
   "niveau": "A2"
@@ -2817,8 +2797,7 @@
       ],
       "have (posséder) est un verbe d'état → How long have you had… ?"
      ]
-    ],
-    "tag": "preterit-pp"
+    ]
    },
    {
     "titre": "Raconter : was doing, used to",
@@ -2950,8 +2929,7 @@
       ],
       "would + verbe = habitude du passé (dans un récit)."
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "La voix passive",
@@ -3083,8 +3061,7 @@
       ],
       "have been sold = ont été vendus."
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Qui, que, où : who, which, where",
@@ -3216,8 +3193,7 @@
       ],
       "« Ce que » au début d'une phrase = What."
      ]
-    ],
-    "tag": "pronom"
+    ]
    },
    {
     "titre": "Verbe + -ING ou + TO ?",
@@ -3348,672 +3324,6 @@
        "J'ai perdu la clé de la porte."
       ],
       "forget to = oublier de (faire). forget + -ing = oublier qu'on a fait."
-     ]
-    ],
-    "tag": "temps"
-   },
-   {
-    "titre": "Prétérit ou present perfect ?",
-    "tag": "preterit-pp",
-    "regle": {
-     "texte": "**Prétérit** (*I saw*) : action terminée à un moment **précis** du passé : *yesterday, last year, in 2019, two days ago, when I was a child*.\n**Present perfect** (*I have seen*) : **pas de moment précis**, lien avec maintenant : expérience (*ever, never*), bilan (*already, yet, just*), durée jusqu'à maintenant (*for, since*).\nAstuce : si tu peux répondre à « quand ? », c'est le prétérit.",
-     "exemples": [
-      [
-       "I saw that film last week.",
-       "J'ai vu ce film la semaine dernière."
-      ],
-      [
-       "I have never seen that film.",
-       "Je n'ai jamais vu ce film."
-      ],
-      [
-       "Have you finished yet?",
-       "Tu as déjà fini ?"
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "J'ai perdu mes clés hier.",
-      "I lost my keys yesterday.",
-      [
-       "I have lost my keys yesterday.",
-       "I lose my keys yesterday.",
-       "I have lose my keys yesterday."
-      ],
-      "yesterday = moment précis → prétérit."
-     ],
-     [
-      "fr-en",
-      "J'ai perdu mes clés : je ne peux pas entrer.",
-      "I have lost my keys: I can't get in.",
-      [
-       "I lost my keys: I can't get in yesterday.",
-       "I have lose my keys: I can't get in.",
-       "I am lost my keys: I can't get in."
-      ],
-      "Conséquence maintenant, sans moment précis → present perfect."
-     ],
-     [
-      "fr-en",
-      "Tu es déjà allé au Japon ?",
-      "Have you ever been to Japan?",
-      [
-       "Did you ever go to Japan last year?",
-       "Have you ever went to Japan?",
-       "Are you ever been to Japan?"
-      ],
-      "Expérience de vie (ever) → present perfect. been to = être allé à."
-     ],
-     [
-      "fr-en",
-      "Nous sommes allés au Japon en 2019.",
-      "We went to Japan in 2019.",
-      [
-       "We have been to Japan in 2019.",
-       "We have gone to Japan in 2019.",
-       "We go to Japan in 2019."
-      ],
-      "in 2019 = moment précis → prétérit."
-     ],
-     [
-      "fr-en",
-      "Elle vient juste de partir.",
-      "She has just left.",
-      [
-       "She just has left.",
-       "She has just leave.",
-       "She is just left."
-      ],
-      "just se place entre have et le participe."
-     ],
-     [
-      "fr-en",
-      "Je n'ai pas encore mangé.",
-      "I haven't eaten yet.",
-      [
-       "I didn't eat yet.",
-       "I haven't yet ate.",
-       "I haven't eat yet."
-      ],
-      "yet (pas encore) se met en fin de phrase négative, avec le present perfect."
-     ],
-     [
-      "en-fr",
-      "When did you start playing the guitar?",
-      "Quand as-tu commencé la guitare ?",
-      [
-       "Depuis quand joues-tu de la guitare ?",
-       "Quand vas-tu commencer la guitare ?",
-       "Pourquoi as-tu arrêté la guitare ?"
-      ],
-      "When + prétérit : question sur un moment précis."
-     ],
-     [
-      "en-fr",
-      "I've already seen this episode.",
-      "J'ai déjà vu cet épisode.",
-      [
-       "Je vais voir cet épisode.",
-       "Je n'ai jamais vu cet épisode.",
-       "J'ai vu cet épisode hier."
-      ],
-      "already = déjà."
-     ],
-     [
-      "en-fr",
-      "How long have you known her?",
-      "Depuis combien de temps la connais-tu ?",
-      [
-       "Quand l'as-tu connue ?",
-       "Combien de temps l'as-tu connue ?",
-       "Comment l'as-tu connue ?"
-      ],
-      "How long + present perfect = depuis combien de temps (et ça continue)."
-     ],
-     [
-      "fr-en",
-      "Il a travaillé ici pendant trois ans, puis il est parti.",
-      "He worked here for three years, then he left.",
-      [
-       "He has worked here for three years, then he left.",
-       "He has worked here since three years, then he left.",
-       "He works here for three years, then he left."
-      ],
-      "C'est fini (il est parti) → prétérit, même avec for."
-     ]
-    ]
-   },
-   {
-    "titre": "Parler du futur : will, going to, présent",
-    "tag": "temps",
-    "regle": {
-     "texte": "**will** : décision prise sur le moment, promesse, prédiction (*I'll help you. It will rain.*).\n**be going to** : intention déjà décidée, ou ce qu'on voit arriver (*I'm going to study medicine. Look, it's going to fall!*).\n**présent en -ing** : rendez-vous, plan organisé (*I'm meeting Tom tomorrow.*).\n**présent simple** : horaires officiels (*The train leaves at 6.*).",
-     "exemples": [
-      [
-       "I'll call you tonight.",
-       "Je t'appellerai ce soir."
-      ],
-      [
-       "We're going to move next year.",
-       "Nous allons déménager l'an prochain."
-      ],
-      [
-       "I'm seeing the dentist on Monday.",
-       "Je vois le dentiste lundi."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Il sonne ? J'y vais ! (décision immédiate)",
-      "Someone's at the door? I'll get it!",
-      [
-       "Someone's at the door? I'm going to get it!",
-       "Someone's at the door? I get it tomorrow!",
-       "Someone's at the door? I will to get it!"
-      ],
-      "Décision prise sur le moment → will."
-     ],
-     [
-      "fr-en",
-      "Nous allons acheter une maison (c'est décidé).",
-      "We're going to buy a house.",
-      [
-       "We will to buy a house.",
-       "We going to buy a house.",
-       "We're going buy a house."
-      ],
-      "Intention déjà décidée → be going to + base."
-     ],
-     [
-      "fr-en",
-      "Je dîne avec Sarah demain soir (c'est prévu).",
-      "I'm having dinner with Sarah tomorrow evening.",
-      [
-       "I have dinner with Sarah tomorrow evening.",
-       "I'm have dinner with Sarah tomorrow evening.",
-       "I will having dinner with Sarah tomorrow evening."
-      ],
-      "Rendez-vous organisé → présent en -ing."
-     ],
-     [
-      "fr-en",
-      "Le film commence à 20 h.",
-      "The film starts at 8 pm.",
-      [
-       "The film will starts at 8 pm.",
-       "The film is start at 8 pm.",
-       "The film starting at 8 pm."
-      ],
-      "Horaire officiel → présent simple (avec -s)."
-     ],
-     [
-      "fr-en",
-      "Regarde ces nuages : il va pleuvoir.",
-      "Look at those clouds: it's going to rain.",
-      [
-       "Look at those clouds: it rains.",
-       "Look at those clouds: it will raining.",
-       "Look at those clouds: it's go to rain."
-      ],
-      "On voit que ça arrive → going to."
-     ],
-     [
-      "fr-en",
-      "Je te promets que je ne le dirai à personne.",
-      "I promise I won't tell anyone.",
-      [
-       "I promise I don't tell anyone.",
-       "I promise I won't to tell anyone.",
-       "I promise I willn't tell anyone."
-      ],
-      "Promesse → will ; négation : won't."
-     ],
-     [
-      "en-fr",
-      "I think the team will win.",
-      "Je pense que l'équipe va gagner.",
-      [
-       "Je pense que l'équipe a gagné.",
-       "Je pense que l'équipe veut gagner.",
-       "Je pense que l'équipe gagnait."
-      ],
-      "Prédiction → will."
-     ],
-     [
-      "en-fr",
-      "What are you doing this weekend?",
-      "Qu'est-ce que tu fais ce week-end ?",
-      [
-       "Qu'est-ce que tu as fait ce week-end ?",
-       "Que fais-tu d'habitude le week-end ?",
-       "Qu'est-ce que tu faisais ce week-end ?"
-      ],
-      "Présent en -ing + moment futur = projet."
-     ],
-     [
-      "en-fr",
-      "Shall I open the window?",
-      "Tu veux que j'ouvre la fenêtre ?",
-      [
-       "Dois-je fermer la fenêtre ?",
-       "J'ouvrirai la fenêtre.",
-       "Tu as ouvert la fenêtre ?"
-      ],
-      "Shall I…? = proposition (« veux-tu que je… »)."
-     ],
-     [
-      "fr-en",
-      "Quand tu arriveras, je t'appellerai.",
-      "When you arrive, I'll call you.",
-      [
-       "When you will arrive, I'll call you.",
-       "When you arrive, I call you tomorrow.",
-       "When you'll arrive, I'll call you."
-      ],
-      "Après when (futur), présent simple — jamais will."
-     ]
-    ]
-   },
-   {
-    "titre": "Le past perfect : I had done",
-    "tag": "temps",
-    "regle": {
-     "texte": "Le **past perfect** = **had + participe passé**. Il marque une action **antérieure** à une autre action passée (le « plus-que-parfait » français).\n*When I arrived, the film **had** already **started**.* (le film a commencé avant mon arrivée)\nAvec *after, before, by the time, already, never… before*.",
-     "exemples": [
-      [
-       "When I arrived, they had left.",
-       "Quand je suis arrivé, ils étaient partis."
-      ],
-      [
-       "I had never seen snow before.",
-       "Je n'avais jamais vu de neige avant."
-      ],
-      [
-       "She was tired because she had worked all day.",
-       "Elle était fatiguée parce qu'elle avait travaillé toute la journée."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Quand je suis arrivé, le train était parti.",
-      "When I arrived, the train had left.",
-      [
-       "When I arrived, the train has left.",
-       "When I arrived, the train had leave.",
-       "When I had arrived, the train left."
-      ],
-      "L'action la plus ancienne (le départ) → had + participe."
-     ],
-     [
-      "fr-en",
-      "Je n'avais jamais joué à ce jeu avant.",
-      "I had never played this game before.",
-      [
-       "I have never played this game before yesterday.",
-       "I had never play this game before.",
-       "I never had played this game before."
-      ],
-      "never se place entre had et le participe."
-     ],
-     [
-      "fr-en",
-      "Il était fatigué parce qu'il avait mal dormi.",
-      "He was tired because he had slept badly.",
-      [
-       "He was tired because he has slept badly.",
-       "He was tired because he had sleep badly.",
-       "He was tired because he slept bad."
-      ],
-      "Cause antérieure → past perfect. Adverbe : badly."
-     ],
-     [
-      "fr-en",
-      "Après qu'elle eut fini, elle est sortie.",
-      "After she had finished, she went out.",
-      [
-       "After she has finished, she went out.",
-       "After she had finish, she went out.",
-       "After she finished, she had went out."
-      ],
-      "Action finie avant l'autre → had finished."
-     ],
-     [
-      "fr-en",
-      "Nous avions déjà mangé quand ils sont venus.",
-      "We had already eaten when they came.",
-      [
-       "We have already eaten when they came.",
-       "We had already ate when they came.",
-       "We already eat when they came."
-      ],
-      "eat → ate → eaten."
-     ],
-     [
-      "en-fr",
-      "By the time we got there, the shop had closed.",
-      "Le temps qu'on arrive, le magasin avait fermé.",
-      [
-       "Quand on est arrivés, le magasin fermait.",
-       "Le magasin fermera avant qu'on arrive.",
-       "On est arrivés avant la fermeture du magasin."
-      ],
-      "By the time = le temps que, au moment où."
-     ],
-     [
-      "en-fr",
-      "She realised she had forgotten her phone.",
-      "Elle s'est rendu compte qu'elle avait oublié son téléphone.",
-      [
-       "Elle a oublié qu'elle avait son téléphone.",
-       "Elle s'est rendu compte qu'elle oubliait son téléphone.",
-       "Elle oubliera son téléphone."
-      ],
-      "realise = se rendre compte."
-     ],
-     [
-      "en-fr",
-      "I had just sat down when the phone rang.",
-      "Je venais de m'asseoir quand le téléphone a sonné.",
-      [
-       "Je m'étais assis après l'appel.",
-       "Je viens de m'asseoir et le téléphone sonne.",
-       "Je me suis assis quand le téléphone a sonné."
-      ],
-      "had just = venais de."
-     ],
-     [
-      "fr-en",
-      "Elle ne m'a pas reconnu parce que j'avais changé.",
-      "She didn't recognise me because I had changed.",
-      [
-       "She didn't recognise me because I have changed.",
-       "She didn't recognised me because I had changed.",
-       "She hadn't recognise me because I changed."
-      ],
-      "Après didn't : base verbale (recognise)."
-     ],
-     [
-      "fr-en",
-      "Avant de venir ici, il avait vécu à Rome.",
-      "Before coming here, he had lived in Rome.",
-      [
-       "Before coming here, he has lived in Rome.",
-       "Before to come here, he had lived in Rome.",
-       "Before coming here, he had live in Rome."
-      ],
-      "Before + verbe en -ing."
-     ]
-    ]
-   },
-   {
-    "titre": "Questions indirectes et polies",
-    "tag": "ordre",
-    "regle": {
-     "texte": "Une question **indirecte** commence par une formule (*Can you tell me…, Do you know…, I wonder…*) et garde l'**ordre normal** sujet + verbe, **sans do/does/did** :\n*Where is the station?* → *Can you tell me where **the station is**?*\n*What time does it start?* → *Do you know what time **it starts**?*\nOui / non → **if** ou **whether** : *I wonder if she's coming.*",
-     "exemples": [
-      [
-       "Can you tell me where the station is?",
-       "Pouvez-vous me dire où est la gare ?"
-      ],
-      [
-       "Do you know what time it starts?",
-       "Savez-vous à quelle heure ça commence ?"
-      ],
-      [
-       "I wonder if she's coming.",
-       "Je me demande si elle vient."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Pouvez-vous me dire où est la gare ?",
-      "Can you tell me where the station is?",
-      [
-       "Can you tell me where is the station?",
-       "Can you tell me where does the station is?",
-       "Can you say me where the station is?"
-      ],
-      "Question indirecte : sujet + verbe (the station is)."
-     ],
-     [
-      "fr-en",
-      "Savez-vous à quelle heure ça commence ?",
-      "Do you know what time it starts?",
-      [
-       "Do you know what time does it start?",
-       "Do you know what time it start?",
-       "Do you know what time starts it?"
-      ],
-      "Pas de does dans la question indirecte ; it starts (avec -s)."
-     ],
-     [
-      "fr-en",
-      "Je me demande s'il va venir.",
-      "I wonder if he's going to come.",
-      [
-       "I wonder is he going to come.",
-       "I wonder if is he going to come.",
-       "I ask me if he's going to come."
-      ],
-      "Oui / non → if (ou whether)."
-     ],
-     [
-      "fr-en",
-      "Pourriez-vous me dire combien ça coûte ?",
-      "Could you tell me how much it costs?",
-      [
-       "Could you tell me how much does it cost?",
-       "Could you tell me how much it cost?",
-       "Could you tell me how many it costs?"
-      ],
-      "how much it costs : ordre normal, -s."
-     ],
-     [
-      "fr-en",
-      "Je ne sais pas où il habite.",
-      "I don't know where he lives.",
-      [
-       "I don't know where does he live.",
-       "I don't know where he live.",
-       "I don't know where lives he."
-      ],
-      "Ordre normal : he lives."
-     ],
-     [
-      "fr-en",
-      "Tu sais pourquoi elle est partie ?",
-      "Do you know why she left?",
-      [
-       "Do you know why did she leave?",
-       "Do you know why she leaved?",
-       "Do you know why she has leave?"
-      ],
-      "Pas de did : why she left."
-     ],
-     [
-      "en-fr",
-      "Would you mind telling me your name?",
-      "Ça vous dérangerait de me dire votre nom ?",
-      [
-       "Pourquoi me demandez-vous mon nom ?",
-       "Vous rappelez-vous mon nom ?",
-       "Je ne vous dirai pas mon nom."
-      ],
-      "Would you mind + -ing = ça vous dérangerait de…"
-     ],
-     [
-      "en-fr",
-      "I'm not sure whether it's open today.",
-      "Je ne suis pas sûr que ce soit ouvert aujourd'hui.",
-      [
-       "Je suis sûr que c'est ouvert aujourd'hui.",
-       "Je ne sais pas quand ça ouvre.",
-       "C'est ouvert, j'en suis sûr."
-      ],
-      "whether = si (doute)."
-     ],
-     [
-      "en-fr",
-      "Can you remind me what we need to buy?",
-      "Tu peux me rappeler ce qu'on doit acheter ?",
-      [
-       "Tu peux me dire où acheter ça ?",
-       "Tu te souviens de ce qu'on a acheté ?",
-       "Tu peux acheter ce dont on a besoin ?"
-      ],
-      "remind someone = rappeler à quelqu'un."
-     ],
-     [
-      "fr-en",
-      "Elle m'a demandé si j'aimais le jazz.",
-      "She asked me if I liked jazz.",
-      [
-       "She asked me if did I like jazz.",
-       "She asked me do I like jazz.",
-       "She asked to me if I liked jazz."
-      ],
-      "ask someone (sans to) + if + ordre normal."
-     ]
-    ]
-   },
-   {
-    "titre": "Too, enough, so, such",
-    "tag": "ordre",
-    "regle": {
-     "texte": "**too + adjectif** = trop : *It's too hot.*  **too much / too many + nom** : *too much noise, too many people*.\n**adjectif + enough** = assez (après l'adjectif !) : *He isn't old **enough**.*  **enough + nom** : *enough money*.\n**so + adjectif** : *It's so cold!*  **such (a) + (adjectif +) nom** : *It's such a nice day! such good friends*.\nConséquence : *so … that / such … that*.",
-     "exemples": [
-      [
-       "This coffee is too hot to drink.",
-       "Ce café est trop chaud pour être bu."
-      ],
-      [
-       "She isn't old enough to drive.",
-       "Elle n'est pas assez âgée pour conduire."
-      ],
-      [
-       "It was such a good film!",
-       "C'était un si bon film !"
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Il n'est pas assez grand.",
-      "He isn't tall enough.",
-      [
-       "He isn't enough tall.",
-       "He isn't too tall enough.",
-       "He isn't tall sufficient."
-      ],
-      "enough se place APRÈS l'adjectif."
-     ],
-     [
-      "fr-en",
-      "On n'a pas assez de temps.",
-      "We don't have enough time.",
-      [
-       "We don't have time enough of.",
-       "We don't have enough of time.",
-       "We don't have too time."
-      ],
-      "enough se place AVANT le nom, sans of."
-     ],
-     [
-      "fr-en",
-      "Il y a trop de monde ici.",
-      "There are too many people here.",
-      [
-       "There are too much people here.",
-       "There is too many people here.",
-       "There are very many people here."
-      ],
-      "people est pluriel → too many."
-     ],
-     [
-      "fr-en",
-      "C'est un si beau jour !",
-      "It's such a beautiful day!",
-      [
-       "It's so a beautiful day!",
-       "It's such beautiful day!",
-       "It's a so beautiful day!"
-      ],
-      "such a + adjectif + nom."
-     ],
-     [
-      "fr-en",
-      "Il faisait si froid que nous sommes restés à l'intérieur.",
-      "It was so cold that we stayed inside.",
-      [
-       "It was such cold that we stayed inside.",
-       "It was too cold that we stayed inside.",
-       "It was so cold than we stayed inside."
-      ],
-      "so + adjectif + that."
-     ],
-     [
-      "fr-en",
-      "Ce sac est trop lourd pour moi.",
-      "This bag is too heavy for me.",
-      [
-       "This bag is too much heavy for me.",
-       "This bag is heavy enough for me to.",
-       "This bag is very heavy for to me."
-      ],
-      "too + adjectif (pas too much)."
-     ],
-     [
-      "en-fr",
-      "I've had enough of this noise!",
-      "J'en ai assez de ce bruit !",
-      [
-       "Il n'y a pas assez de bruit !",
-       "Ce bruit est assez fort.",
-       "J'aime assez ce bruit."
-      ],
-      "have had enough of = en avoir assez de."
-     ],
-     [
-      "en-fr",
-      "They are such good friends.",
-      "Ce sont de si bons amis.",
-      [
-       "Ce sont des amis assez bons.",
-       "Ils sont trop amis.",
-       "Ce sont des amis comme ça."
-      ],
-      "such + adjectif + nom pluriel (sans a)."
-     ],
-     [
-      "en-fr",
-      "It's too late to change your mind.",
-      "Il est trop tard pour changer d'avis.",
-      [
-       "Il n'est pas trop tard pour changer d'avis.",
-       "Il est assez tard pour changer d'avis.",
-       "Tu changes souvent d'avis."
-      ],
-      "too … to = trop … pour."
-     ],
-     [
-      "fr-en",
-      "Je suis tellement content que tu sois là !",
-      "I'm so happy you're here!",
-      [
-       "I'm such happy you're here!",
-       "I'm too happy you're here!",
-       "I'm so much happy you're here!"
-      ],
-      "so + adjectif seul."
      ]
     ]
    }
@@ -4153,8 +3463,7 @@
       ],
       "had had = plus-que-parfait de have. C'est normal !"
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Le discours indirect",
@@ -4286,8 +3595,7 @@
       ],
       "would never = ne … plus jamais (futur dans le passé)."
      ]
-    ],
-    "tag": "ordre"
+    ]
    },
    {
     "titre": "Deviner : must be, can't be, might have",
@@ -4419,8 +3727,7 @@
       ],
       "might be = sont peut-être."
      ]
-    ],
-    "tag": "modal"
+    ]
    },
    {
     "titre": "Regrets et souhaits : I wish, if only",
@@ -4552,8 +3859,7 @@
       ],
       "wishes she had studied = regret sur le passé."
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Les phrasal verbs essentiels",
@@ -4684,672 +3990,6 @@
        "They broke off last year."
       ],
       "break up = se séparer. break down = tomber en panne. break out = éclater (guerre, incendie)."
-     ]
-    ],
-    "tag": "preposition"
-   },
-   {
-    "titre": "Le passif avancé",
-    "tag": "temps",
-    "regle": {
-     "texte": "Passif = **be (au bon temps) + participe passé** : *It **has been** sold. It **is being** repaired. It **will be** done.*\nFormules journalistiques : ***It is said that** he… / **He is said to** be rich.* (on dit que…)\n**have something done** = faire faire : *I had my car repaired.*\nModal + passif : *It **must be done** today. It **could have been** worse.*",
-     "exemples": [
-      [
-       "The road is being repaired.",
-       "La route est en train d'être réparée."
-      ],
-      [
-       "He is said to be very rich.",
-       "On dit qu'il est très riche."
-      ],
-      [
-       "It should have been done earlier.",
-       "Ça aurait dû être fait plus tôt."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "La maison a été vendue.",
-      "The house has been sold.",
-      [
-       "The house has sold.",
-       "The house has been sell.",
-       "The house is been sold."
-      ],
-      "present perfect passif : has been + participe."
-     ],
-     [
-      "fr-en",
-      "Le pont est en train d'être réparé.",
-      "The bridge is being repaired.",
-      [
-       "The bridge is been repaired.",
-       "The bridge is repairing.",
-       "The bridge being repaired."
-      ],
-      "En cours : is being + participe."
-     ],
-     [
-      "fr-en",
-      "On dit qu'il est très riche.",
-      "He is said to be very rich.",
-      [
-       "He is said that he is very rich.",
-       "He says to be very rich.",
-       "It is said him to be very rich."
-      ],
-      "He is said to + base."
-     ],
-     [
-      "fr-en",
-      "Ça doit être fait aujourd'hui.",
-      "It must be done today.",
-      [
-       "It must done today.",
-       "It must be do today.",
-       "It must to be done today."
-      ],
-      "modal + be + participe."
-     ],
-     [
-      "fr-en",
-      "J'ai fait réparer mon ordinateur.",
-      "I had my computer repaired.",
-      [
-       "I made my computer repair.",
-       "I had repaired my computer by someone.",
-       "I had my computer repair."
-      ],
-      "have something done = faire faire."
-     ],
-     [
-      "fr-en",
-      "Ça aurait pu être pire.",
-      "It could have been worse.",
-      [
-       "It could be been worse.",
-       "It could have be worse.",
-       "It could has been worse."
-      ],
-      "could have been = aurait pu être."
-     ],
-     [
-      "en-fr",
-      "The results will be announced tomorrow.",
-      "Les résultats seront annoncés demain.",
-      [
-       "Les résultats ont été annoncés hier.",
-       "Ils annonceront demain leurs résultats.",
-       "Les résultats sont annoncés chaque jour."
-      ],
-      "will be + participe = futur passif."
-     ],
-     [
-      "en-fr",
-      "It is believed that the painting was stolen.",
-      "On pense que le tableau a été volé.",
-      [
-       "On croit que le tableau est à vendre.",
-       "Le tableau a été volé, c'est certain.",
-       "On a cru voler le tableau."
-      ],
-      "It is believed that… = on pense que…"
-     ],
-     [
-      "en-fr",
-      "She got her hair cut yesterday.",
-      "Elle s'est fait couper les cheveux hier.",
-      [
-       "Elle s'est coupé les cheveux elle-même.",
-       "Elle a coupé les cheveux de quelqu'un.",
-       "Elle va se faire couper les cheveux."
-      ],
-      "get something done = se faire faire (familier)."
-     ],
-     [
-      "fr-en",
-      "Le courriel n'avait pas été envoyé.",
-      "The email hadn't been sent.",
-      [
-       "The email hadn't sent.",
-       "The email wasn't been sent.",
-       "The email hadn't been send."
-      ],
-      "past perfect passif : had been + participe (send → sent)."
-     ]
-    ]
-   },
-   {
-    "titre": "Present perfect continu : I've been waiting",
-    "tag": "preterit-pp",
-    "regle": {
-     "texte": "**have been + verbe-ing** : action qui dure depuis un moment jusqu'à maintenant (souvent avec *for / since / how long*), ou dont on voit les traces.\n*I've been waiting for an hour.* (j'attends depuis une heure)\n*You look tired. **Have you been running**?*\nAvec les verbes d'état (*know, like, believe*) : present perfect simple : *I've known her for years.*",
-     "exemples": [
-      [
-       "I've been waiting for an hour.",
-       "J'attends depuis une heure."
-      ],
-      [
-       "How long have you been learning English?",
-       "Depuis combien de temps apprends-tu l'anglais ?"
-      ],
-      [
-       "It's been raining all day.",
-       "Il pleut depuis ce matin."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "J'attends depuis vingt minutes.",
-      "I've been waiting for twenty minutes.",
-      [
-       "I'm waiting since twenty minutes.",
-       "I wait for twenty minutes.",
-       "I've been waiting since twenty minutes."
-      ],
-      "Depuis + durée → for ; temps : have been + -ing."
-     ],
-     [
-      "fr-en",
-      "Elle apprend le japonais depuis 2022.",
-      "She has been learning Japanese since 2022.",
-      [
-       "She is learning Japanese since 2022.",
-       "She has been learning Japanese for 2022.",
-       "She learns Japanese since 2022."
-      ],
-      "Depuis + point de départ → since."
-     ],
-     [
-      "fr-en",
-      "Depuis combien de temps joues-tu à ce jeu ?",
-      "How long have you been playing this game?",
-      [
-       "How long are you playing this game?",
-       "Since when do you play this game?",
-       "How long you have been playing this game?"
-      ],
-      "How long + have you been + -ing ?"
-     ],
-     [
-      "fr-en",
-      "Il pleut depuis ce matin.",
-      "It's been raining since this morning.",
-      [
-       "It's raining since this morning.",
-       "It rains since this morning.",
-       "It's been raining for this morning."
-      ],
-      "It's been = it has been."
-     ],
-     [
-      "fr-en",
-      "Je la connais depuis des années.",
-      "I've known her for years.",
-      [
-       "I've been knowing her for years.",
-       "I know her for years.",
-       "I know her since years."
-      ],
-      "know = verbe d'état → present perfect simple."
-     ],
-     [
-      "fr-en",
-      "Tu as l'air essoufflé : tu as couru ?",
-      "You're out of breath: have you been running?",
-      [
-       "You're out of breath: did you run since?",
-       "You're out of breath: are you running for?",
-       "You're out of breath: have you run been?"
-      ],
-      "Traces visibles d'une activité → present perfect continu."
-     ],
-     [
-      "en-fr",
-      "We've been working on this project for months.",
-      "Nous travaillons sur ce projet depuis des mois.",
-      [
-       "Nous avons travaillé sur ce projet il y a des mois.",
-       "Nous travaillerons sur ce projet pendant des mois.",
-       "Ce projet a pris des mois."
-      ],
-      "for months = depuis des mois (et ça continue)."
-     ],
-     [
-      "en-fr",
-      "I've been thinking about what you said.",
-      "J'ai réfléchi à ce que tu as dit.",
-      [
-       "Je ne pense pas à ce que tu as dit.",
-       "Je penserai à ce que tu dis.",
-       "J'avais oublié ce que tu as dit."
-      ],
-      "Activité récente, qui a duré."
-     ],
-     [
-      "en-fr",
-      "How long has he been living here?",
-      "Depuis combien de temps habite-t-il ici ?",
-      [
-       "Combien de temps a-t-il vécu ici avant ?",
-       "Quand est-il parti d'ici ?",
-       "Va-t-il habiter ici longtemps ?"
-      ],
-      "How long has he been + -ing = depuis combien de temps."
-     ],
-     [
-      "fr-en",
-      "J'ai regardé des séries toute la journée.",
-      "I've been watching series all day.",
-      [
-       "I'm watching series all the day.",
-       "I've been watched series all day.",
-       "I've been watch series all day."
-      ],
-      "have been + -ing (watching)."
-     ]
-    ]
-   },
-   {
-    "titre": "Les modaux du passé : should have, could have",
-    "tag": "modal",
-    "regle": {
-     "texte": "**modal + have + participe passé** parle du passé :\n**should have** = aurais dû (regret, reproche) · **shouldn't have** = n'aurais pas dû\n**could have** = aurais pu (possibilité non réalisée) · **would have** = aurais (fait)\n**must have** = a dû (déduction sûre) · **can't have** = ne peut pas avoir · **might have** = a peut-être.",
-     "exemples": [
-      [
-       "You should have told me.",
-       "Tu aurais dû me le dire."
-      ],
-      [
-       "We could have won.",
-       "Nous aurions pu gagner."
-      ],
-      [
-       "She must have forgotten.",
-       "Elle a dû oublier."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Tu aurais dû me le dire.",
-      "You should have told me.",
-      [
-       "You should told me.",
-       "You should have tell me.",
-       "You would must tell me."
-      ],
-      "should have + participe."
-     ],
-     [
-      "fr-en",
-      "Je n'aurais pas dû manger autant.",
-      "I shouldn't have eaten so much.",
-      [
-       "I shouldn't eat so much yesterday.",
-       "I shouldn't have ate so much.",
-       "I didn't should have eaten so much."
-      ],
-      "eat → ate → eaten."
-     ],
-     [
-      "fr-en",
-      "Nous aurions pu gagner.",
-      "We could have won.",
-      [
-       "We could won.",
-       "We could have win.",
-       "We can have won."
-      ],
-      "could have + participe (win → won)."
-     ],
-     [
-      "fr-en",
-      "Elle a dû oublier.",
-      "She must have forgotten.",
-      [
-       "She must forgot.",
-       "She had to forget.",
-       "She must have forget."
-      ],
-      "Déduction sur le passé → must have + participe."
-     ],
-     [
-      "fr-en",
-      "Il ne peut pas l'avoir vu : il était à Paris.",
-      "He can't have seen it: he was in Paris.",
-      [
-       "He mustn't have seen it: he was in Paris.",
-       "He can't saw it: he was in Paris.",
-       "He couldn't see it yesterday: he was in Paris."
-      ],
-      "Impossibilité dans le passé → can't have."
-     ],
-     [
-      "fr-en",
-      "Ils sont peut-être partis plus tôt.",
-      "They might have left earlier.",
-      [
-       "They might left earlier.",
-       "They might have leave earlier.",
-       "They may to have left earlier."
-      ],
-      "might have = peut-être (passé)."
-     ],
-     [
-      "en-fr",
-      "I would have helped you if you had asked.",
-      "Je t'aurais aidé si tu avais demandé.",
-      [
-       "Je t'aiderai si tu demandes.",
-       "Je t'ai aidé parce que tu as demandé.",
-       "Je t'aidais quand tu demandais."
-      ],
-      "would have = aurais (fait)."
-     ],
-     [
-      "en-fr",
-      "You needn't have brought a gift.",
-      "Tu n'avais pas besoin d'apporter de cadeau.",
-      [
-       "Tu dois apporter un cadeau.",
-       "Tu as oublié d'apporter un cadeau.",
-       "Tu n'apporteras pas de cadeau."
-      ],
-      "needn't have = ce n'était pas nécessaire (mais tu l'as fait)."
-     ],
-     [
-      "en-fr",
-      "The lights are off: they must have gone to bed.",
-      "Les lumières sont éteintes : ils ont dû aller se coucher.",
-      [
-       "Les lumières sont éteintes : ils doivent aller se coucher.",
-       "Ils vont éteindre les lumières.",
-       "Ils ne sont pas encore couchés."
-      ],
-      "must have gone = ont dû aller (déduction)."
-     ],
-     [
-      "fr-en",
-      "Tu aurais pu te faire mal !",
-      "You could have hurt yourself!",
-      [
-       "You could hurt yourself yesterday!",
-       "You could have hurted yourself!",
-       "You can have hurt yourself!"
-      ],
-      "hurt → hurt → hurt."
-     ]
-    ]
-   },
-   {
-    "titre": "Futur continu et futur antérieur",
-    "tag": "temps",
-    "regle": {
-     "texte": "**will be + -ing** (futur continu) : action en cours à un moment futur : *This time tomorrow, I'**ll be flying** to New York.*\n**will have + participe** (futur antérieur) : action terminée avant un moment futur, souvent avec **by** : *By 2030, I'**ll have finished** my studies.*",
-     "exemples": [
-      [
-       "This time tomorrow, I'll be lying on the beach.",
-       "Demain à la même heure, je serai allongé sur la plage."
-      ],
-      [
-       "By Friday, we'll have finished.",
-       "D'ici vendredi, nous aurons fini."
-      ],
-      [
-       "Will you be using the car tonight?",
-       "Tu vas te servir de la voiture ce soir ?"
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Demain à cette heure-ci, je serai en train de voler vers Tokyo.",
-      "This time tomorrow, I'll be flying to Tokyo.",
-      [
-       "This time tomorrow, I'll fly to Tokyo since.",
-       "This time tomorrow, I'm being flying to Tokyo.",
-       "This time tomorrow, I'll be fly to Tokyo."
-      ],
-      "Action en cours à un moment futur → will be + -ing."
-     ],
-     [
-      "fr-en",
-      "D'ici vendredi, j'aurai fini le rapport.",
-      "By Friday, I'll have finished the report.",
-      [
-       "Until Friday, I'll finish the report.",
-       "By Friday, I'll finished the report.",
-       "By Friday, I'll have finish the report."
-      ],
-      "by = d'ici (au plus tard) ; will have + participe."
-     ],
-     [
-      "fr-en",
-      "Ils seront partis quand tu arriveras.",
-      "They'll have left when you arrive.",
-      [
-       "They'll have left when you will arrive.",
-       "They'll leave when you arrived.",
-       "They'll have leave when you arrive."
-      ],
-      "Après when : présent simple (you arrive)."
-     ],
-     [
-      "fr-en",
-      "Dans dix ans, nous aurons vécu ici vingt ans.",
-      "In ten years, we'll have lived here for twenty years.",
-      [
-       "In ten years, we'll live here since twenty years.",
-       "In ten years, we'll have lived here since twenty years.",
-       "In ten years, we have lived here for twenty years."
-      ],
-      "Durée jusqu'à un moment futur : will have + participe + for."
-     ],
-     [
-      "fr-en",
-      "Tu vas utiliser l'ordinateur ce soir ?",
-      "Will you be using the computer tonight?",
-      [
-       "Will you using the computer tonight?",
-       "Are you be using the computer tonight?",
-       "Will you be use the computer tonight?"
-      ],
-      "Question polie sur un projet : will you be + -ing ?"
-     ],
-     [
-      "en-fr",
-      "By the end of the year, she'll have saved enough money.",
-      "D'ici la fin de l'année, elle aura économisé assez d'argent.",
-      [
-       "À la fin de l'année, elle dépensera son argent.",
-       "Elle a économisé de l'argent l'année dernière.",
-       "Elle économise de l'argent tous les ans."
-      ],
-      "save = économiser."
-     ],
-     [
-      "en-fr",
-      "Don't call at 8: we'll be having dinner.",
-      "N'appelle pas à 8 h : nous serons en train de dîner.",
-      [
-       "Appelle à 8 h : nous aurons dîné.",
-       "N'appelle pas à 8 h : nous avons dîné.",
-       "Appelle-nous pour le dîner à 8 h."
-      ],
-      "will be + -ing = serons en train de."
-     ],
-     [
-      "en-fr",
-      "I won't have finished by then.",
-      "Je n'aurai pas fini d'ici là.",
-      [
-       "Je ne finirai jamais.",
-       "J'avais fini avant.",
-       "Je finis maintenant."
-      ],
-      "won't have + participe."
-     ],
-     [
-      "fr-en",
-      "La semaine prochaine, je travaillerai de chez moi.",
-      "Next week, I'll be working from home.",
-      [
-       "Next week, I'll working from home.",
-       "Next week, I'm be working from home.",
-       "Next week, I'll be work from home."
-      ],
-      "Situation en cours pendant une période future."
-     ],
-     [
-      "fr-en",
-      "Le film aura commencé avant qu'on arrive.",
-      "The film will have started before we arrive.",
-      [
-       "The film will have started before we will arrive.",
-       "The film will start before we arrived.",
-       "The film will have start before we arrive."
-      ],
-      "Après before (futur) : présent simple."
-     ]
-    ]
-   },
-   {
-    "titre": "Les relatives avancées : whose, whom, what",
-    "tag": "pronom",
-    "regle": {
-     "texte": "**whose** = dont (possession) : *the man **whose** car was stolen*.\n**whom** = qui / que (complément, registre soutenu), surtout après une préposition : *the person **to whom** I spoke*.\n**what** = ce que / ce qui (sans antécédent) : ***What** I need is sleep.*\n**which** peut reprendre toute une phrase : *He was late, **which** annoyed me.*",
-     "exemples": [
-      [
-       "That's the girl whose brother is a pilot.",
-       "C'est la fille dont le frère est pilote."
-      ],
-      [
-       "What I like is his honesty.",
-       "Ce que j'aime, c'est son honnêteté."
-      ],
-      [
-       "He passed, which surprised everyone.",
-       "Il a réussi, ce qui a surpris tout le monde."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "C'est l'homme dont la voiture a été volée.",
-      "That's the man whose car was stolen.",
-      [
-       "That's the man who's car was stolen.",
-       "That's the man which car was stolen.",
-       "That's the man whom car was stolen."
-      ],
-      "dont + possession → whose (≠ who's = who is)."
-     ],
-     [
-      "fr-en",
-      "Ce que je veux, c'est dormir.",
-      "What I want is to sleep.",
-      [
-       "That I want is to sleep.",
-       "Which I want is to sleep.",
-       "What I want it is to sleep."
-      ],
-      "ce que (sans antécédent) → what."
-     ],
-     [
-      "fr-en",
-      "La personne à qui j'ai parlé était gentille.",
-      "The person to whom I spoke was kind.",
-      [
-       "The person to who I spoke to was kind.",
-       "The person whom I spoke was kind.",
-       "The person which I spoke to was kind."
-      ],
-      "Préposition + whom (registre soutenu)."
-     ],
-     [
-      "fr-en",
-      "Il est arrivé en retard, ce qui m'a énervé.",
-      "He arrived late, which annoyed me.",
-      [
-       "He arrived late, what annoyed me.",
-       "He arrived late, that annoyed me.",
-       "He arrived late, who annoyed me."
-      ],
-      "which reprend toute la phrase précédente."
-     ],
-     [
-      "fr-en",
-      "J'ai deux frères, qui sont tous les deux médecins.",
-      "I have two brothers, both of whom are doctors.",
-      [
-       "I have two brothers, both of them are doctors.",
-       "I have two brothers, both of who are doctors.",
-       "I have two brothers, which both are doctors."
-      ],
-      "quantité + of whom (personnes)."
-     ],
-     [
-      "fr-en",
-      "C'est l'entreprise pour laquelle je travaille.",
-      "That's the company I work for.",
-      [
-       "That's the company for that I work.",
-       "That's the company where I work for.",
-       "That's the company I work for it."
-      ],
-      "En anglais courant, la préposition va à la fin."
-     ],
-     [
-      "en-fr",
-      "She's the singer whose songs I love.",
-      "C'est la chanteuse dont j'adore les chansons.",
-      [
-       "C'est la chanteuse qui adore mes chansons.",
-       "C'est la chanteuse que j'adore.",
-       "C'est la chanteuse qui chante mes chansons."
-      ],
-      "whose songs = dont les chansons."
-     ],
-     [
-      "en-fr",
-      "Tell me what happened.",
-      "Dis-moi ce qui s'est passé.",
-      [
-       "Dis-moi quand ça s'est passé.",
-       "Dis-moi qui est arrivé.",
-       "Dis-moi si ça s'est passé."
-      ],
-      "what = ce qui / ce que."
-     ],
-     [
-      "en-fr",
-      "The town where I grew up has changed a lot.",
-      "La ville où j'ai grandi a beaucoup changé.",
-      [
-       "La ville où je vais grandir changera.",
-       "J'ai changé de ville en grandissant.",
-       "La ville a grandi plus que moi."
-      ],
-      "grow up = grandir."
-     ],
-     [
-      "fr-en",
-      "Tout ce dont j'ai besoin, c'est de toi.",
-      "All I need is you.",
-      [
-       "All what I need is you.",
-       "All that I need of is you.",
-       "Everything what I need is you."
-      ],
-      "tout ce que → all (that), jamais « all what »."
      ]
     ]
    }
@@ -5489,8 +4129,7 @@
       ],
       "Little did she know = elle était loin de se douter."
      ]
-    ],
-    "tag": "ordre"
+    ]
    },
    {
     "titre": "Faire faire : have something done",
@@ -5622,8 +4261,7 @@
       ],
       "get your eyes tested = te faire examiner les yeux."
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Argumenter : despite, whereas, unless",
@@ -5755,8 +4393,7 @@
       ],
       "instead of + -ING = au lieu de."
      ]
-    ],
-    "tag": "vocabulaire"
+    ]
    },
    {
     "titre": "Expressions idiomatiques",
@@ -5888,8 +4525,7 @@
       ],
       "in the same boat = dans la même situation (difficile)."
      ]
-    ],
-    "tag": "vocabulaire"
+    ]
    },
    {
     "titre": "Nuancer son opinion",
@@ -6020,672 +4656,6 @@
        "J'aimerais que tu le dises à quelqu'un."
       ],
       "I'd rather + quelqu'un + prétérit = je préférerais que…"
-     ]
-    ],
-    "tag": "vocabulaire"
-   },
-   {
-    "titre": "Inversion après une expression négative",
-    "tag": "ordre",
-    "regle": {
-     "texte": "Après une expression négative ou restrictive placée **en tête** de phrase (*Never, Rarely, Seldom, Not only, No sooner, Hardly, Under no circumstances, Only then, Little*), on **inverse** l'auxiliaire et le sujet, comme dans une question :\n***Never have I** seen such a mess.*  ***Not only did she** win, she broke the record.*\nRegistre soutenu ou effet d'insistance.",
-     "exemples": [
-      [
-       "Never have I seen such a mess.",
-       "Je n'ai jamais vu un tel désordre."
-      ],
-      [
-       "Not only did she win, but she also broke the record.",
-       "Non seulement elle a gagné, mais elle a aussi battu le record."
-      ],
-      [
-       "Under no circumstances should you open this door.",
-       "Vous ne devez en aucun cas ouvrir cette porte."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Je n'ai jamais vu un tel désordre.",
-      "Never have I seen such a mess.",
-      [
-       "Never I have seen such a mess.",
-       "Never have I saw such a mess.",
-       "Never I saw such a mess."
-      ],
-      "Never en tête → have I seen."
-     ],
-     [
-      "fr-en",
-      "Non seulement il a menti, mais il a aussi volé.",
-      "Not only did he lie, but he also stole.",
-      [
-       "Not only he lied, but he also stole.",
-       "Not only did he lied, but he also stole.",
-       "Not only lied he, but he also stole."
-      ],
-      "Not only + did + sujet + base verbale."
-     ],
-     [
-      "fr-en",
-      "À peine étais-je arrivé que le téléphone a sonné.",
-      "Hardly had I arrived when the phone rang.",
-      [
-       "Hardly I had arrived when the phone rang.",
-       "Hardly had I arrive when the phone rang.",
-       "Hardly did I arrived when the phone rang."
-      ],
-      "Hardly had I + participe … when."
-     ],
-     [
-      "fr-en",
-      "Vous ne devez en aucun cas toucher ce bouton.",
-      "Under no circumstances should you touch this button.",
-      [
-       "Under no circumstances you should touch this button.",
-       "Under no circumstances should you to touch this button.",
-       "In no circumstances you must touch this button."
-      ],
-      "Under no circumstances + should you + base."
-     ],
-     [
-      "fr-en",
-      "Ce n'est qu'alors que j'ai compris.",
-      "Only then did I understand.",
-      [
-       "Only then I understood.",
-       "Only then did I understood.",
-       "Only then understood I."
-      ],
-      "Only then + did I + base."
-     ],
-     [
-      "fr-en",
-      "Rarement ai-je mangé aussi bien.",
-      "Rarely have I eaten so well.",
-      [
-       "Rarely I have eaten so well.",
-       "Rarely have I ate so well.",
-       "Rarely did I have eaten so well."
-      ],
-      "Rarely en tête → inversion."
-     ],
-     [
-      "en-fr",
-      "Little did they know what was coming.",
-      "Ils étaient loin de se douter de ce qui allait arriver.",
-      [
-       "Ils savaient très bien ce qui allait arriver.",
-       "Ils en savaient un peu sur ce qui arrivait.",
-       "Ils ne voulaient pas savoir ce qui était arrivé."
-      ],
-      "Little did they know = ils étaient loin de se douter."
-     ],
-     [
-      "en-fr",
-      "No sooner had we left than it started to rain.",
-      "Nous étions à peine partis qu'il s'est mis à pleuvoir.",
-      [
-       "Nous sommes partis parce qu'il pleuvait.",
-       "Il pleuvait avant notre départ.",
-       "Nous partirons dès qu'il pleuvra."
-      ],
-      "No sooner … than = à peine … que."
-     ],
-     [
-      "en-fr",
-      "Seldom does he admit he's wrong.",
-      "Il reconnaît rarement qu'il a tort.",
-      [
-       "Il reconnaît souvent qu'il a tort.",
-       "Il n'a jamais tort.",
-       "Il a rarement tort."
-      ],
-      "Seldom = rarement."
-     ],
-     [
-      "fr-en",
-      "Nulle part ailleurs vous ne trouverez de meilleurs prix.",
-      "Nowhere else will you find better prices.",
-      [
-       "Nowhere else you will find better prices.",
-       "Nowhere else will you found better prices.",
-       "Anywhere else you won't find better prices."
-      ],
-      "Nowhere en tête → will you find."
-     ]
-    ]
-   },
-   {
-    "titre": "Conditionnels mixtes",
-    "tag": "temps",
-    "regle": {
-     "texte": "On mélange les conditionnels 2 et 3 quand la condition et le résultat ne sont pas au même moment :\nPassé → présent : ***If I had studied** medicine, **I would be** a doctor now.*\nPrésent → passé : ***If I were** braver, **I would have said** something.*\nAutres formes : *Had I known… (= If I had known), Were I you… (= If I were you), Should you need… (= If you need)*.",
-     "exemples": [
-      [
-       "If I had taken that job, I would be rich now.",
-       "Si j'avais accepté ce poste, je serais riche aujourd'hui."
-      ],
-      [
-       "If she weren't so shy, she would have spoken.",
-       "Si elle n'était pas si timide, elle aurait parlé."
-      ],
-      [
-       "Had I known, I would have come.",
-       "Si j'avais su, je serais venu."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Si j'avais accepté ce poste, je serais riche aujourd'hui.",
-      "If I had taken that job, I would be rich now.",
-      [
-       "If I took that job, I would have been rich now.",
-       "If I would have taken that job, I would be rich now.",
-       "If I had took that job, I would be rich now."
-      ],
-      "Passé → présent : if + past perfect, would + base."
-     ],
-     [
-      "fr-en",
-      "Si elle n'était pas si timide, elle aurait parlé.",
-      "If she weren't so shy, she would have spoken.",
-      [
-       "If she hadn't been so shy, she would speak.",
-       "If she wasn't so shy, she would have speak.",
-       "If she weren't so shy, she will have spoken."
-      ],
-      "Présent → passé : if + prétérit, would have + participe."
-     ],
-     [
-      "fr-en",
-      "Si j'avais su, je serais venu.",
-      "Had I known, I would have come.",
-      [
-       "Had I know, I would have come.",
-       "If I knew, I would have come.",
-       "Have I known, I would have come."
-      ],
-      "Had I known = If I had known (inversion)."
-     ],
-     [
-      "fr-en",
-      "Si j'étais toi, j'accepterais.",
-      "Were I you, I would accept.",
-      [
-       "Was I you, I would accept.",
-       "Were I you, I will accept.",
-       "If I am you, I would accept."
-      ],
-      "Were I you = If I were you (soutenu)."
-     ],
-     [
-      "fr-en",
-      "Si vous avez besoin d'aide, appelez-moi.",
-      "Should you need any help, call me.",
-      [
-       "Should you needed any help, call me.",
-       "If you would need any help, call me.",
-       "Should you need any help, you call me tomorrow."
-      ],
-      "Should you need = if you need (formel)."
-     ],
-     [
-      "fr-en",
-      "S'il n'avait pas raté le bus, il serait là maintenant.",
-      "If he hadn't missed the bus, he would be here now.",
-      [
-       "If he didn't miss the bus, he would be here now.",
-       "If he hadn't missed the bus, he would have been here now.",
-       "If he wouldn't have missed the bus, he would be here now."
-      ],
-      "Cause passée, conséquence présente."
-     ],
-     [
-      "en-fr",
-      "If I spoke French better, I would have got the job.",
-      "Si je parlais mieux français, j'aurais obtenu le poste.",
-      [
-       "Si j'avais mieux parlé français, j'obtiendrais le poste.",
-       "Je parle bien français, alors j'ai obtenu le poste.",
-       "J'obtiendrai le poste si je parle français."
-      ],
-      "Présent (je ne parle pas bien) → passé (je n'ai pas eu le poste)."
-     ],
-     [
-      "en-fr",
-      "Had it not been for you, I would have failed.",
-      "Sans toi, j'aurais échoué.",
-      [
-       "Grâce à toi, j'ai échoué.",
-       "Sans toi, j'échouerai.",
-       "Tu as échoué avec moi."
-      ],
-      "Had it not been for = sans (passé)."
-     ],
-     [
-      "en-fr",
-      "But for the rain, we would have stayed longer.",
-      "Sans la pluie, nous serions restés plus longtemps.",
-      [
-       "À cause de la pluie, nous resterons.",
-       "Nous sommes restés malgré la pluie.",
-       "S'il pleut, nous resterons."
-      ],
-      "But for = sans, n'eût été."
-     ],
-     [
-      "fr-en",
-      "Si nous étions partis plus tôt, nous ne serions pas en retard.",
-      "If we had left earlier, we wouldn't be late.",
-      [
-       "If we left earlier, we wouldn't have been late now.",
-       "If we had left earlier, we won't be late.",
-       "If we had leave earlier, we wouldn't be late."
-      ],
-      "Passé → présent."
-     ]
-    ]
-   },
-   {
-    "titre": "Souhaits et préférences : I'd rather, it's time",
-    "tag": "temps",
-    "regle": {
-     "texte": "**I'd rather + base** = je préférerais : *I'd rather stay.*\n**I'd rather + sujet + prétérit** (pour quelqu'un d'autre) : *I'd rather **you didn't** smoke.*\n**It's (high) time + sujet + prétérit** = il est (grand) temps que : *It's time **we left**.*\n**as if / as though + prétérit** : *He talks as if he **knew** everything.*\n**I wish + would** : agacement : *I wish you **would** stop.*",
-     "exemples": [
-      [
-       "I'd rather you didn't tell anyone.",
-       "Je préférerais que tu ne le dises à personne."
-      ],
-      [
-       "It's high time we went home.",
-       "Il est grand temps que nous rentrions."
-      ],
-      [
-       "She behaves as if she owned the place.",
-       "Elle se comporte comme si les lieux lui appartenaient."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Je préférerais que tu ne fumes pas ici.",
-      "I'd rather you didn't smoke here.",
-      [
-       "I'd rather you don't smoke here.",
-       "I'd prefer you didn't to smoke here.",
-       "I'd rather that you not smoking here."
-      ],
-      "I'd rather + sujet + prétérit."
-     ],
-     [
-      "fr-en",
-      "Il est grand temps que nous partions.",
-      "It's high time we left.",
-      [
-       "It's high time we leave.",
-       "It's high time we have left.",
-       "It's high time for we left."
-      ],
-      "It's high time + sujet + prétérit."
-     ],
-     [
-      "fr-en",
-      "Je préférerais rester à la maison.",
-      "I'd rather stay at home.",
-      [
-       "I'd rather to stay at home.",
-       "I'd rather staying at home.",
-       "I'd rather stayed at home myself."
-      ],
-      "I'd rather + base verbale (même sujet)."
-     ],
-     [
-      "fr-en",
-      "Il parle comme s'il savait tout.",
-      "He talks as if he knew everything.",
-      [
-       "He talks as if he knows everything since.",
-       "He talks like if he knew everything.",
-       "He talks as if he know everything."
-      ],
-      "as if + prétérit (irréel)."
-     ],
-     [
-      "fr-en",
-      "J'aimerais que tu arrêtes de m'interrompre.",
-      "I wish you would stop interrupting me.",
-      [
-       "I wish you stop interrupting me.",
-       "I wish you will stop interrupting me.",
-       "I wish you would stop to interrupt me."
-      ],
-      "I wish + would = agacement."
-     ],
-     [
-      "fr-en",
-      "Tu ferais mieux de te dépêcher.",
-      "You'd better hurry up.",
-      [
-       "You'd better to hurry up.",
-       "You'd better hurrying up.",
-       "You had better to hurry up."
-      ],
-      "had better + base verbale."
-     ],
-     [
-      "en-fr",
-      "I'd sooner walk than take that bus.",
-      "Je préférerais marcher plutôt que de prendre ce bus.",
-      [
-       "Je vais prendre ce bus plus tôt.",
-       "Je marche plus vite que ce bus.",
-       "Je prendrai ce bus bientôt."
-      ],
-      "would sooner = would rather."
-     ],
-     [
-      "en-fr",
-      "Suppose you lost your job, what would you do?",
-      "Imagine que tu perdes ton travail, que ferais-tu ?",
-      [
-       "Tu as perdu ton travail, que vas-tu faire ?",
-       "Si tu trouves du travail, que feras-tu ?",
-       "Tu crois que tu vas perdre ton travail ?"
-      ],
-      "Suppose + prétérit = imagine que (hypothèse)."
-     ],
-     [
-      "en-fr",
-      "It's about time you apologised.",
-      "Il serait temps que tu t'excuses.",
-      [
-       "Tu t'es excusé à temps.",
-       "Il est l'heure de s'excuser à la fin.",
-       "Tu t'excuses tout le temps."
-      ],
-      "It's about time = il serait temps que."
-     ],
-     [
-      "fr-en",
-      "On dirait qu'il va pleuvoir.",
-      "It looks as if it's going to rain.",
-      [
-       "It looks like if it's going to rain.",
-       "It seems as it's going to rain.",
-       "It looks as if it going to rain."
-      ],
-      "Ici, probabilité réelle → présent après as if."
-     ]
-    ]
-   },
-   {
-    "titre": "Rapporter avec précision : verbes introducteurs",
-    "tag": "vocabulaire",
-    "regle": {
-     "texte": "Au lieu de *say / tell*, des verbes plus précis, chacun avec sa construction :\n**+ to + base** : *agree, offer, promise, refuse, threaten* → *He **refused to** pay.*\n**+ quelqu'un + to + base** : *advise, encourage, invite, persuade, remind, warn* → *She **reminded me to** call.*\n**+ -ing** : *admit, deny, suggest, recommend* → *He **denied stealing** it.*\n**+ préposition + -ing** : *apologise for, accuse someone of, insist on, blame someone for*.",
-     "exemples": [
-      [
-       "He refused to pay the bill.",
-       "Il a refusé de payer l'addition."
-      ],
-      [
-       "She reminded me to call my mother.",
-       "Elle m'a rappelé d'appeler ma mère."
-      ],
-      [
-       "He denied taking the money.",
-       "Il a nié avoir pris l'argent."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Il a nié avoir pris l'argent.",
-      "He denied taking the money.",
-      [
-       "He denied to take the money.",
-       "He denied that taking the money.",
-       "He denied to have took the money."
-      ],
-      "deny + -ing."
-     ],
-     [
-      "fr-en",
-      "Elle m'a conseillé de partir.",
-      "She advised me to leave.",
-      [
-       "She advised me leaving.",
-       "She advised to me to leave.",
-       "She advised me that leave."
-      ],
-      "advise someone to + base."
-     ],
-     [
-      "fr-en",
-      "Il a proposé qu'on aille au cinéma.",
-      "He suggested going to the cinema.",
-      [
-       "He suggested us to go to the cinema.",
-       "He suggested to go to the cinema.",
-       "He suggested we going to the cinema."
-      ],
-      "suggest + -ing (ou suggest that we go), jamais suggest someone to."
-     ],
-     [
-      "fr-en",
-      "Elle s'est excusée d'être en retard.",
-      "She apologised for being late.",
-      [
-       "She apologised to be late.",
-       "She apologised for be late.",
-       "She excused for being late."
-      ],
-      "apologise for + -ing."
-     ],
-     [
-      "fr-en",
-      "Ils l'ont accusé de tricher.",
-      "They accused him of cheating.",
-      [
-       "They accused him to cheat.",
-       "They accused him for cheating.",
-       "They accused him of cheat."
-      ],
-      "accuse someone of + -ing."
-     ],
-     [
-      "fr-en",
-      "Il a menacé d'appeler la police.",
-      "He threatened to call the police.",
-      [
-       "He threatened calling the police to.",
-       "He threatened us call the police.",
-       "He threatened of calling the police."
-      ],
-      "threaten to + base."
-     ],
-     [
-      "en-fr",
-      "She insisted on paying for everyone.",
-      "Elle a tenu à payer pour tout le monde.",
-      [
-       "Elle a refusé de payer pour tout le monde.",
-       "Elle a demandé à tout le monde de payer.",
-       "Elle a payé seulement pour elle."
-      ],
-      "insist on + -ing = tenir à, insister pour."
-     ],
-     [
-      "en-fr",
-      "He admitted making a mistake.",
-      "Il a reconnu avoir fait une erreur.",
-      [
-       "Il a nié avoir fait une erreur.",
-       "Il a été admis malgré une erreur.",
-       "Il fera une erreur."
-      ],
-      "admit + -ing = reconnaître, avouer."
-     ],
-     [
-      "en-fr",
-      "They persuaded me to stay.",
-      "Ils m'ont persuadé de rester.",
-      [
-       "Ils m'ont empêché de rester.",
-       "Ils ont décidé de rester.",
-       "Ils m'ont demandé si je restais."
-      ],
-      "persuade someone to = persuader quelqu'un de."
-     ],
-     [
-      "fr-en",
-      "Il a promis de ne jamais recommencer.",
-      "He promised never to do it again.",
-      [
-       "He promised to never doing it again.",
-       "He promised me never do it again.",
-       "He promised not doing it again ever."
-      ],
-      "promise (not / never) to + base."
-     ]
-    ]
-   },
-   {
-    "titre": "Mettre en relief : What I need is…, It was… that",
-    "tag": "ordre",
-    "regle": {
-     "texte": "Pour insister sur un élément, on « coupe » la phrase (phrase clivée) :\n***What** I need **is** a holiday.* (Ce dont j'ai besoin, c'est…)\n***It was** Tom **who** called, not Sam.* / ***It's** the price **that** worries me.*\n***All** I want **is**…* (tout ce que je veux, c'est…) · ***The thing is**, …* · ***What happened was (that)**…*\nEmphase avec **do / did** : *I **do** like it! She **did** call.*",
-     "exemples": [
-      [
-       "What I need is a holiday.",
-       "Ce dont j'ai besoin, ce sont des vacances."
-      ],
-      [
-       "It was Tom who called, not Sam.",
-       "C'est Tom qui a appelé, pas Sam."
-      ],
-      [
-       "I do like your idea!",
-       "J'aime vraiment ton idée !"
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Ce dont j'ai besoin, ce sont des vacances.",
-      "What I need is a holiday.",
-      [
-       "That I need is a holiday.",
-       "What I need it is a holiday.",
-       "Which I need is a holiday."
-      ],
-      "What + sujet + verbe + is…"
-     ],
-     [
-      "fr-en",
-      "C'est Tom qui a appelé, pas Sam.",
-      "It was Tom who called, not Sam.",
-      [
-       "It was Tom which called, not Sam.",
-       "This was Tom who called, not Sam.",
-       "It was Tom who did call, not Sam's."
-      ],
-      "It was + personne + who."
-     ],
-     [
-      "fr-en",
-      "C'est le prix qui m'inquiète.",
-      "It's the price that worries me.",
-      [
-       "It's the price what worries me.",
-       "It's the price that worry me.",
-       "That's the price it worries me."
-      ],
-      "It's … that + verbe (-s : the price worries)."
-     ],
-     [
-      "fr-en",
-      "Tout ce que je veux, c'est dormir.",
-      "All I want is to sleep.",
-      [
-       "All what I want is to sleep.",
-       "All I want it is to sleep.",
-       "Everything what I want is to sleep."
-      ],
-      "All (that) I want is…"
-     ],
-     [
-      "fr-en",
-      "J'aime vraiment ton idée !",
-      "I do like your idea!",
-      [
-       "I does like your idea!",
-       "I do likes your idea!",
-       "I did like your idea now!"
-      ],
-      "do + base = emphase."
-     ],
-     [
-      "fr-en",
-      "Ce qui s'est passé, c'est qu'il a oublié.",
-      "What happened was that he forgot.",
-      [
-       "What it happened was that he forgot.",
-       "That happened was that he forgot.",
-       "What happened was that he forgotten."
-      ],
-      "What happened was (that)…"
-     ],
-     [
-      "en-fr",
-      "The thing is, I don't have time.",
-      "Le problème, c'est que je n'ai pas le temps.",
-      [
-       "La chose, c'est le temps.",
-       "J'ai du temps pour ça.",
-       "Le temps est une chose importante."
-      ],
-      "The thing is = le problème, c'est que."
-     ],
-     [
-      "en-fr",
-      "It wasn't until midnight that he came home.",
-      "Il n'est rentré qu'à minuit.",
-      [
-       "Il est rentré avant minuit.",
-       "Il est rentré à minuit et demi.",
-       "Il n'est pas rentré de la nuit."
-      ],
-      "It wasn't until … that = ce n'est qu'à … que."
-     ],
-     [
-      "en-fr",
-      "She did warn you!",
-      "Elle t'avait bien prévenu !",
-      [
-       "Elle ne t'a pas prévenu !",
-       "Elle va te prévenir !",
-       "Tu l'as prévenue !"
-      ],
-      "did + base = emphase (« bien »)."
-     ],
-     [
-      "fr-en",
-      "C'est à Londres que je l'ai rencontrée.",
-      "It was in London that I met her.",
-      [
-       "It was in London where I met her there.",
-       "It was London that I met her.",
-       "This was in London that I met her."
-      ],
-      "It was + complément de lieu + that."
      ]
     ]
    }
@@ -6825,8 +4795,7 @@
       ],
       "It's high time + prétérit = il est grand temps que."
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Structures avancées : participiales",
@@ -6958,8 +4927,7 @@
       ],
       "Not having + participe = n'ayant pas…"
      ]
-    ],
-    "tag": "temps"
+    ]
    },
    {
     "titre": "Idiomes et proverbes avancés",
@@ -7091,8 +5059,7 @@
       ],
       "sit on the fence = rester neutre, ne pas choisir."
      ]
-    ],
-    "tag": "vocabulaire"
+    ]
    },
    {
     "titre": "Registres : formel ou familier ?",
@@ -7224,8 +5191,7 @@
       ],
       "no worries / no big deal = pas de souci, pas grave (familier)."
      ]
-    ],
-    "tag": "vocabulaire"
+    ]
    },
    {
     "titre": "Faux amis et pièges subtils",
@@ -7356,672 +5322,6 @@
        "I hadn't the opportunity of talk to him."
       ],
       "occasion (moment favorable) = chance / opportunity."
-     ]
-    ],
-    "tag": "faux-ami"
-   },
-   {
-    "titre": "Nuances des modaux : needn't have, might well",
-    "tag": "modal",
-    "regle": {
-     "texte": "**needn't have done** : c'était inutile, mais tu l'as fait · **didn't need to** : ce n'était pas nécessaire (et en général on ne l'a pas fait).\n**might well / may well** : il est bien possible que · **might as well** : autant (faire) · **could hardly** : ne pouvait guère.\n**be bound to** : être sûr de · **be supposed to** : être censé · **dare** : *How dare you!*",
-     "exemples": [
-      [
-       "You needn't have cooked: we've eaten.",
-       "Ce n'était pas la peine de cuisiner : nous avons mangé."
-      ],
-      [
-       "It might well rain later.",
-       "Il se peut bien qu'il pleuve plus tard."
-      ],
-      [
-       "We might as well go home.",
-       "Autant rentrer."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Ce n'était pas la peine de venir (mais tu es venu).",
-      "You needn't have come.",
-      [
-       "You didn't need come.",
-       "You needn't to have come.",
-       "You haven't needed come."
-      ],
-      "needn't have + participe = inutile mais fait."
-     ],
-     [
-      "fr-en",
-      "Il se peut bien qu'elle ait raison.",
-      "She may well be right.",
-      [
-       "She may good be right.",
-       "She well may to be right.",
-       "She may well being right."
-      ],
-      "may well = il est bien possible."
-     ],
-     [
-      "fr-en",
-      "Autant rentrer à la maison.",
-      "We might as well go home.",
-      [
-       "We might also go home.",
-       "We might as well to go home.",
-       "We may as good go home."
-      ],
-      "might as well + base = autant."
-     ],
-     [
-      "fr-en",
-      "Il est sûr de gagner.",
-      "He is bound to win.",
-      [
-       "He is bound to winning.",
-       "He is bound for win.",
-       "He bounds to win."
-      ],
-      "be bound to + base = être sûr de."
-     ],
-     [
-      "fr-en",
-      "Tu es censé être au travail.",
-      "You're supposed to be at work.",
-      [
-       "You're supposed being at work.",
-       "You suppose to be at work.",
-       "You're supposing to be at work."
-      ],
-      "be supposed to = être censé."
-     ],
-     [
-      "fr-en",
-      "Je n'ai pas eu besoin d'attendre (et je n'ai pas attendu).",
-      "I didn't need to wait.",
-      [
-       "I needn't have waited.",
-       "I didn't need wait.",
-       "I haven't need to wait."
-      ],
-      "didn't need to = pas nécessaire (non fait)."
-     ],
-     [
-      "en-fr",
-      "I could hardly believe my eyes.",
-      "J'en croyais à peine mes yeux.",
-      [
-       "J'ai durement cru mes yeux.",
-       "Je ne voyais rien.",
-       "Je croyais tout ce que je voyais."
-      ],
-      "could hardly = pouvait à peine."
-     ],
-     [
-      "en-fr",
-      "How dare you speak to me like that!",
-      "Comment oses-tu me parler comme ça !",
-      [
-       "Comment peux-tu parler si bien !",
-       "Pourquoi me parles-tu ?",
-       "Ose me parler comme ça !"
-      ],
-      "How dare you = comment oses-tu."
-     ],
-     [
-      "en-fr",
-      "You shouldn't have gone to all that trouble.",
-      "Il ne fallait pas te donner tout ce mal.",
-      [
-       "Tu n'aurais pas dû avoir des ennuis.",
-       "Tu ne devrais pas aller là-bas.",
-       "Tu as eu tous ces problèmes."
-      ],
-      "go to the trouble = se donner du mal."
-     ],
-     [
-      "fr-en",
-      "Il a pu partir plus tôt (il en a eu la possibilité et l'a fait).",
-      "He was able to leave earlier.",
-      [
-       "He could leave earlier yesterday finally.",
-       "He could have left earlier.",
-       "He was able leave earlier."
-      ],
-      "Réussite ponctuelle au passé → was able to."
-     ]
-    ]
-   },
-   {
-    "titre": "Les collocations : make, do, heavy, strong",
-    "tag": "vocabulaire",
-    "regle": {
-     "texte": "Les mots vont par paires naturelles (collocations), souvent différentes du français :\n**make** : a mistake, a decision, progress, an effort, money, friends · **do** : homework, the shopping, a favour, research, damage.\n**heavy** rain / traffic · **strong** coffee / wind · **high** temperature · **deep** sleep · **take** a photo / an exam · **pay** attention.",
-     "exemples": [
-      [
-       "She made a big mistake.",
-       "Elle a fait une grosse erreur."
-      ],
-      [
-       "Could you do me a favour?",
-       "Tu pourrais me rendre un service ?"
-      ],
-      [
-       "There was heavy traffic.",
-       "Il y avait beaucoup de circulation."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "J'ai fait une erreur.",
-      "I made a mistake.",
-      [
-       "I did a mistake.",
-       "I made an error mistake.",
-       "I have done a mistake."
-      ],
-      "make a mistake (jamais do)."
-     ],
-     [
-      "fr-en",
-      "Tu peux me rendre un service ?",
-      "Can you do me a favour?",
-      [
-       "Can you make me a favour?",
-       "Can you render me a service?",
-       "Can you do a favour for me service?"
-      ],
-      "do someone a favour."
-     ],
-     [
-      "fr-en",
-      "Il pleuvait très fort.",
-      "There was heavy rain.",
-      [
-       "There was strong rain.",
-       "There was big rain.",
-       "There was hard rain much."
-      ],
-      "heavy rain (pluie forte)."
-     ],
-     [
-      "fr-en",
-      "J'aime le café fort.",
-      "I like strong coffee.",
-      [
-       "I like heavy coffee.",
-       "I like hard coffee.",
-       "I like powerful coffee."
-      ],
-      "strong coffee."
-     ],
-     [
-      "fr-en",
-      "Elle a pris une décision.",
-      "She made a decision.",
-      [
-       "She took a decision for.",
-       "She did a decision.",
-       "She has make a decision."
-      ],
-      "make a decision (take a decision existe en anglais britannique, mais make est plus courant)."
-     ],
-     [
-      "fr-en",
-      "Fais attention !",
-      "Pay attention!",
-      [
-       "Make attention!",
-       "Do attention!",
-       "Take attention!"
-      ],
-      "pay attention = faire attention."
-     ],
-     [
-      "en-fr",
-      "He's making good progress.",
-      "Il fait de bons progrès.",
-      [
-       "Il fait de la bonne publicité.",
-       "Il prépare un bon programme.",
-       "Il fait un bon procès."
-      ],
-      "make progress = progresser."
-     ],
-     [
-      "en-fr",
-      "The storm did a lot of damage.",
-      "La tempête a fait beaucoup de dégâts.",
-      [
-       "La tempête a fait beaucoup de bruit.",
-       "La tempête a été très dangereuse.",
-       "La tempête a duré longtemps."
-      ],
-      "do damage = causer des dégâts."
-     ],
-     [
-      "en-fr",
-      "I fell into a deep sleep.",
-      "Je suis tombé dans un profond sommeil.",
-      [
-       "Je suis tombé en dormant.",
-       "J'ai eu un sommeil agité.",
-       "Je me suis endormi tard."
-      ],
-      "deep sleep."
-     ],
-     [
-      "fr-en",
-      "J'ai passé un examen hier.",
-      "I took an exam yesterday.",
-      [
-       "I passed an exam yesterday maybe.",
-       "I made an exam yesterday.",
-       "I did pass an exam yesterday."
-      ],
-      "take an exam = passer ; pass an exam = réussir (faux ami !)."
-     ]
-    ]
-   },
-   {
-    "titre": "Reprises : so do I, I hope so, neither",
-    "tag": "auxiliaire",
-    "regle": {
-     "texte": "On évite de répéter grâce aux **auxiliaires** :\nAccord positif : ***So do I*** (moi aussi) · négatif : ***Neither / Nor do I*** (moi non plus) — avec l'auxiliaire du bon temps : *So did I, So have I, Neither can I*.\nTags : *You're tired, **aren't you**?* · Réponses courtes : *Yes, I **have**.*\n***I think so / I hope so / I'm afraid not / I hope not*** · *if so / if not*.",
-     "exemples": [
-      [
-       "\"I love jazz.\" \"So do I.\"",
-       "« J'adore le jazz. » « Moi aussi. »"
-      ],
-      [
-       "\"I can't swim.\" \"Neither can I.\"",
-       "« Je ne sais pas nager. » « Moi non plus. »"
-      ],
-      [
-       "Will it rain? I hope not.",
-       "Va-t-il pleuvoir ? J'espère que non."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "« J'adore ce jeu. » « Moi aussi. »",
-      "\"I love this game.\" \"So do I.\"",
-      [
-       "\"I love this game.\" \"So am I.\"",
-       "\"I love this game.\" \"Me too do.\"",
-       "\"I love this game.\" \"So I do.\""
-      ],
-      "So + auxiliaire (do) + sujet."
-     ],
-     [
-      "fr-en",
-      "« Je ne sais pas nager. » « Moi non plus. »",
-      "\"I can't swim.\" \"Neither can I.\"",
-      [
-       "\"I can't swim.\" \"Neither I can.\"",
-       "\"I can't swim.\" \"So can't I.\"",
-       "\"I can't swim.\" \"Me neither can.\""
-      ],
-      "Neither + auxiliaire + sujet."
-     ],
-     [
-      "fr-en",
-      "« Je suis allé à Rome. » « Moi aussi. »",
-      "\"I went to Rome.\" \"So did I.\"",
-      [
-       "\"I went to Rome.\" \"So went I.\"",
-       "\"I went to Rome.\" \"So do I.\"",
-       "\"I went to Rome.\" \"So was I.\""
-      ],
-      "Prétérit → So did I."
-     ],
-     [
-      "fr-en",
-      "Tu es fatigué, n'est-ce pas ?",
-      "You're tired, aren't you?",
-      [
-       "You're tired, isn't it?",
-       "You're tired, don't you?",
-       "You're tired, are you not it?"
-      ],
-      "Tag : même auxiliaire, à la forme contraire."
-     ],
-     [
-      "fr-en",
-      "Va-t-il pleuvoir ? J'espère que non.",
-      "Will it rain? I hope not.",
-      [
-       "Will it rain? I don't hope so.",
-       "Will it rain? I hope no.",
-       "Will it rain? I hope not so."
-      ],
-      "I hope not (pas « I don't hope »)."
-     ],
-     [
-      "fr-en",
-      "Elle n'a pas fini, n'est-ce pas ?",
-      "She hasn't finished, has she?",
-      [
-       "She hasn't finished, hasn't she?",
-       "She hasn't finished, did she?",
-       "She hasn't finished, isn't it?"
-      ],
-      "Phrase négative → tag positif."
-     ],
-     [
-      "en-fr",
-      "\"Have you seen it?\" \"Yes, I have.\"",
-      "« Tu l'as vu ? » « Oui. »",
-      [
-       "« Tu l'as vu ? » « Non. »",
-       "« Tu l'as ? » « Oui, je l'ai. »",
-       "« Tu le verras ? » « Oui. »"
-      ],
-      "Réponse courte avec l'auxiliaire."
-     ],
-     [
-      "en-fr",
-      "Are you coming? If not, tell me.",
-      "Tu viens ? Sinon, dis-le-moi.",
-      [
-       "Tu viens ? Si oui, dis-le-moi.",
-       "Tu ne viens pas ? Dis-moi pourquoi.",
-       "Tu viens si tu me le dis."
-      ],
-      "if not = sinon."
-     ],
-     [
-      "en-fr",
-      "\"Is she angry?\" \"I'm afraid so.\"",
-      "« Elle est fâchée ? » « J'en ai bien peur. »",
-      [
-       "« Elle est fâchée ? » « Elle a peur. »",
-       "« Elle est fâchée ? » « Je ne crois pas. »",
-       "« Elle est fâchée ? » « J'ai peur d'elle. »"
-      ],
-      "I'm afraid so = j'en ai bien peur."
-     ],
-     [
-      "fr-en",
-      "« Je n'ai jamais vu la mer. » « Moi non plus. »",
-      "\"I've never seen the sea.\" \"Neither have I.\"",
-      [
-       "\"I've never seen the sea.\" \"Neither did I.\"",
-       "\"I've never seen the sea.\" \"So have I.\"",
-       "\"I've never seen the sea.\" \"Neither I have.\""
-      ],
-      "never = sens négatif → Neither have I."
-     ]
-    ]
-   },
-   {
-    "titre": "Articles : les cas subtils",
-    "tag": "article",
-    "regle": {
-     "texte": "Pas d'article pour une **généralité** (pluriel ou indénombrable) : *Life is short. I love music. Dogs are loyal.*\n**the** quand c'est précis : *the music in this film*.\nPas d'article : *go to bed / school / work / hospital* (fonction), *at night, by car, have lunch, in prison*.\n**the** : *the rich, the French, the Alps, the UK, play the piano*. Pas d'article : *play football, Mount Everest, Lake Geneva*.",
-     "exemples": [
-      [
-       "Life is too short.",
-       "La vie est trop courte."
-      ],
-      [
-       "He went to hospital.",
-       "Il est allé à l'hôpital (comme patient)."
-      ],
-      [
-       "She plays the piano and football.",
-       "Elle joue du piano et au football."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "La vie est trop courte.",
-      "Life is too short.",
-      [
-       "The life is too short.",
-       "A life is too short.",
-       "The life it is too short."
-      ],
-      "Généralité → pas d'article."
-     ],
-     [
-      "fr-en",
-      "J'adore la musique.",
-      "I love music.",
-      [
-       "I love the music.",
-       "I love a music.",
-       "I love the musics."
-      ],
-      "Musique en général → pas d'article."
-     ],
-     [
-      "fr-en",
-      "La musique de ce film est magnifique.",
-      "The music in this film is beautiful.",
-      [
-       "Music in this film is beautiful.",
-       "A music in this film is beautiful.",
-       "The musics in this film are beautiful."
-      ],
-      "Musique précise → the."
-     ],
-     [
-      "fr-en",
-      "Elle joue du piano.",
-      "She plays the piano.",
-      [
-       "She plays piano the.",
-       "She plays a piano music.",
-       "She plays at the piano."
-      ],
-      "Instrument → the piano."
-     ],
-     [
-      "fr-en",
-      "Il joue au tennis.",
-      "He plays tennis.",
-      [
-       "He plays the tennis.",
-       "He plays at tennis.",
-       "He plays a tennis."
-      ],
-      "Sport → pas d'article."
-     ],
-     [
-      "fr-en",
-      "Je vais au lit.",
-      "I'm going to bed.",
-      [
-       "I'm going to the bed.",
-       "I'm going in bed.",
-       "I'm going to a bed."
-      ],
-      "go to bed (fonction) → pas d'article."
-     ],
-     [
-      "en-fr",
-      "The rich should pay more taxes.",
-      "Les riches devraient payer plus d'impôts.",
-      [
-       "Le riche paie plus d'impôts.",
-       "Les impôts devraient enrichir.",
-       "Riches, ils paient plus."
-      ],
-      "the + adjectif = groupe de personnes."
-     ],
-     [
-      "en-fr",
-      "She was taken to hospital.",
-      "Elle a été emmenée à l'hôpital.",
-      [
-       "Elle travaille à l'hôpital.",
-       "Elle a visité l'hôpital.",
-       "Elle a pris l'hôpital."
-      ],
-      "to hospital (comme patiente, sans article en anglais britannique)."
-     ],
-     [
-      "en-fr",
-      "Dogs are loyal animals.",
-      "Les chiens sont des animaux fidèles.",
-      [
-       "Ces chiens sont des animaux fidèles.",
-       "Un chien est loyal envers les animaux.",
-       "Les chiens aiment les animaux."
-      ],
-      "Généralité au pluriel → pas d'article."
-     ],
-     [
-      "fr-en",
-      "Nous avons escaladé le mont Blanc.",
-      "We climbed Mont Blanc.",
-      [
-       "We climbed the Mont Blanc.",
-       "We climbed a Mont Blanc.",
-       "We climbed on the Mont Blanc."
-      ],
-      "Sommet seul → pas d'article (mais the Alps)."
-     ]
-    ]
-   },
-   {
-    "titre": "Prépositions après adjectifs et verbes",
-    "tag": "preposition",
-    "regle": {
-     "texte": "Beaucoup d'adjectifs et de verbes ont **leur** préposition, souvent différente du français :\n*good **at**, interested **in**, keen **on**, afraid **of**, proud **of**, capable **of**, responsible **for**, married **to**, different **from**, similar **to***.\n*depend **on**, consist **of**, object **to**, apologise **for**, succeed **in**, insist **on**, approve **of**, rely **on**.*\nAprès une préposition, le verbe prend **-ing** : *I'm good at **cooking**.*",
-     "exemples": [
-      [
-       "She's good at drawing.",
-       "Elle est douée pour le dessin."
-      ],
-      [
-       "It depends on the weather.",
-       "Ça dépend du temps."
-      ],
-      [
-       "He's married to a doctor.",
-       "Il est marié à une médecin."
-      ]
-     ]
-    },
-    "phrases": [
-     [
-      "fr-en",
-      "Elle est douée en maths.",
-      "She's good at maths.",
-      [
-       "She's good in maths.",
-       "She's good on maths.",
-       "She's good for maths."
-      ],
-      "good at."
-     ],
-     [
-      "fr-en",
-      "Ça dépend du temps.",
-      "It depends on the weather.",
-      [
-       "It depends of the weather.",
-       "It depends from the weather.",
-       "It depends the weather."
-      ],
-      "depend on (jamais of)."
-     ],
-     [
-      "fr-en",
-      "Il est marié à une Anglaise.",
-      "He's married to an Englishwoman.",
-      [
-       "He's married with an Englishwoman.",
-       "He's married at an Englishwoman.",
-       "He's married of an Englishwoman."
-      ],
-      "married to."
-     ],
-     [
-      "fr-en",
-      "Je suis fier de toi.",
-      "I'm proud of you.",
-      [
-       "I'm proud on you.",
-       "I'm proud for you.",
-       "I'm proud about you."
-      ],
-      "proud of."
-     ],
-     [
-      "fr-en",
-      "Elle s'intéresse à l'histoire.",
-      "She's interested in history.",
-      [
-       "She's interested by history.",
-       "She's interested on history.",
-       "She's interested at history."
-      ],
-      "interested in."
-     ],
-     [
-      "fr-en",
-      "Il a réussi à trouver un travail.",
-      "He succeeded in finding a job.",
-      [
-       "He succeeded to find a job.",
-       "He succeeded in find a job.",
-       "He succeeded at finding a job."
-      ],
-      "succeed in + -ing."
-     ],
-     [
-      "en-fr",
-      "The team consists of eleven players.",
-      "L'équipe se compose de onze joueurs.",
-      [
-       "L'équipe consiste à jouer à onze.",
-       "L'équipe a onze joueurs blessés.",
-       "L'équipe choisit onze joueurs."
-      ],
-      "consist of = se composer de."
-     ],
-     [
-      "en-fr",
-      "I object to being treated like this.",
-      "Je refuse qu'on me traite comme ça.",
-      [
-       "Je suis traité comme un objet.",
-       "Je traite les objets comme ça.",
-       "J'accepte d'être traité comme ça."
-      ],
-      "object to + -ing = s'opposer à."
-     ],
-     [
-      "en-fr",
-      "You can rely on me.",
-      "Tu peux compter sur moi.",
-      [
-       "Tu peux te reposer sur le lit.",
-       "Tu peux me relier.",
-       "Tu peux me répondre."
-      ],
-      "rely on = compter sur."
-     ],
-     [
-      "fr-en",
-      "C'est différent de ce que je pensais.",
-      "It's different from what I thought.",
-      [
-       "It's different of what I thought.",
-       "It's different that what I thought.",
-       "It's different than what I think it."
-      ],
-      "different from (than est fréquent en américain)."
      ]
     ]
    }
